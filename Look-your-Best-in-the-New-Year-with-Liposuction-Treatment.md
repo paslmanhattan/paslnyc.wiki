@@ -8,17 +8,17 @@ Plastic surgeons in AAAASF-accredited surgical practices in NYC perform minimall
 
 **Minimally-invasive Techniques**
 
->> SmartLipo Triplex – This is liposuction device uses laser energy to remove stubborn fat. It liquefies fat cells for easy removal and promotes skin tightening.
->> VASERlipo – This revolutionary liposuction technique uses ultrasound technology to liquefy the fat without causing any damage to the surrounding tissues.
->> BodyTite – This device uses patented RFAL (Radio-Frequency Assisted Liposuction) technology to gently melt and remove excess fat. It can significantly reduce the skin laxity with minimal scarring.
+* SmartLipo Triplex – This is liposuction device uses laser energy to remove stubborn fat. It liquefies fat cells for easy removal and promotes skin tightening.
+* VASERlipo – This revolutionary liposuction technique uses ultrasound technology to liquefy the fat without causing any damage to the surrounding tissues.
+* BodyTite – This device uses patented RFAL (Radio-Frequency Assisted Liposuction) technology to gently melt and remove excess fat. It can significantly reduce the skin laxity with minimal scarring.
 
 **Non-invasive Techniques**
 
->> **CoolSculptingZeltiq** – This is technique freezes stubborn fat which is then eliminated via the body’s metabolic processes.
->> **BodyFX** – This advanced system combines radiofrequency energy, suction coupled negative pressure, and deep tissue heating to target excess body fat.
->> **Liposonix** – This revolutionary treatment uses high-intensity focused ultrasound to treat and eliminate stubborn fat
->> **Vanquish** - This radiofrequency device is designed specifically to treat the problematic midsection. It is helps provide a beautifully contoured abdomen and a smaller waistline.
->> **VASERshape** - This ultrasonic body contouring device combines ultrasound and massage therapy to provide candidates with the desired body shape. It is very effective for the arms, abdomen, flanks, hips, buttocks and thighs.
+* **CoolSculptingZeltiq** – This is technique freezes stubborn fat which is then eliminated via the body’s metabolic processes.
+* **BodyFX** – This advanced system combines radiofrequency energy, suction coupled negative pressure, and deep tissue heating to target excess body fat.
+* **Liposonix** – This revolutionary treatment uses high-intensity focused ultrasound to treat and eliminate stubborn fat
+* **Vanquish** - This radiofrequency device is designed specifically to treat the problematic midsection. It is helps provide a beautifully contoured abdomen and a smaller waistline.
+* **VASERshape** - This ultrasonic body contouring device combines ultrasound and massage therapy to provide candidates with the desired body shape. It is very effective for the arms, abdomen, flanks, hips, buttocks and thighs.
 
 **Achieve Your Goal of a Slimmer Body with Liposuction**
 
